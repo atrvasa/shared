@@ -11,4 +11,5 @@ type UserIdentity struct {
 	Username string   `json:"username"`
 	FullName string   `json:"full_name"`
 	RoleIds  []string `json:"role_ids"`
+	PostID   string   `json:"post_id"` // شناسه پست سازمانی کاربر
 }
